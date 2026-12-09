@@ -1,0 +1,34 @@
+'Far221.far_bound_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L221.local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L221.F_opt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Far221.far_bound_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L221.main_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L221.cell_ineq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L221.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L221.main_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L221.disc_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L221.disc_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L221.F_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L221.disc_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L221.mono_2x2y_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+@L221.main_theorem : ∀ {g0 g1 : ℝ → ℝ}, L221.Col g0 g1 → 1 / 154 ≤ L221.F g0 g1
+L221.main_sharp : L221.F L221.gs0 L221.gs1 = 1 / 154
+L221.disc_lower : ∀ (n : ℕ) (col : ℕ → Bool), ↑n ^ 2 / 616 - 7 * (↑n + 1) ≤ ↑(L221.monoTriples n col)
+L221.disc_upper : ∀ (n : ℕ), ↑(L221.monoTriples n (L221.colStar n)) ≤ ↑n ^ 2 / 616 + 12 * (↑n + 1)
+L221.mono_2x2y_z : ∀ (n : ℕ),
+  (∀ (col : ℕ → Bool), ↑n ^ 2 / 616 - 7 * (↑n + 1) ≤ ↑(L221.monoTriples n col)) ∧
+    ∃ col, ↑(L221.monoTriples n col) ≤ ↑n ^ 2 / 616 + 12 * (↑n + 1)
+def L221.monoTriples : ℕ → (ℕ → Bool) → ℕ :=
+fun n col =>
+  {t ∈ Finset.Icc 1 n ×ˢ Finset.Icc 1 n ×ˢ Finset.Icc 1 n |
+      2 * t.1 + 2 * t.2.1 = t.2.2 ∧ col t.1 = col t.2.1 ∧ col t.2.1 = col t.2.2}.card
+def L221.colStar : ℕ → ℕ → Bool :=
+fun n x => if x % 2 = 0 then decide (8 * n ≤ 77 * x ∧ 77 * x ≤ 38 * n) else decide (10 * n ≤ 77 * x)
+'L221.mono_2x2y_z_unordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+L221.mono_2x2y_z_unordered : ∀ (n : ℕ),
+  (∀ (col : ℕ → Bool), ↑n ^ 2 / 1232 - 4 * (↑n + 1) ≤ ↑(L221.monoUnord n col)) ∧
+    ∃ col, ↑(L221.monoUnord n col) ≤ ↑n ^ 2 / 1232 + 7 * (↑n + 1)
+def L221.monoUnord : ℕ → (ℕ → Bool) → ℕ :=
+fun n col =>
+  {t ∈ Finset.Icc 1 n ×ˢ Finset.Icc 1 n ×ˢ Finset.Icc 1 n |
+      t.1 ≤ t.2.1 ∧ 2 * t.1 + 2 * t.2.1 = t.2.2 ∧ col t.1 = col t.2.1 ∧ col t.2.1 = col t.2.2}.card

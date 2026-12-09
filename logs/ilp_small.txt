@@ -1,0 +1,4 @@
+n=34: ordered min 1 (status 0)   unordered min 1 (status 0)
+n=50: ordered min 2 (status 0)   unordered min 2 (status 0)
+n=75: ordered min 6 (status 0)   unordered min 4 (status 0)
+n=100: ordered min 11 (status 0)   unordered min 7 (status 0)

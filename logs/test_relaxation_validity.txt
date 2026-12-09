@@ -1,0 +1,13 @@
+trial 0 family 0: F(g) = 0.00669253  bound = 0.00667777  F-bound = +1.476e-05  OK
+trial 1 family 1: F(g) = 0.12383273  bound = 0.08356052  F-bound = +4.027e-02  OK
+trial 2 family 2: F(g) = 0.12568127  bound = 0.08433785  F-bound = +4.134e-02  OK
+trial 3 family 0: F(g) = 0.00650189  bound = 0.00649079  F-bound = +1.110e-05  OK
+trial 4 family 1: F(g) = 0.12586189  bound = 0.07918589  F-bound = +4.668e-02  OK
+trial 5 family 2: F(g) = 0.12907108  bound = 0.08387632  F-bound = +4.519e-02  OK
+trial 6 family 0: F(g) = 0.00689013  bound = 0.00689012  F-bound = +6.742e-09  OK
+trial 7 family 1: F(g) = 0.12588921  bound = 0.08411088  F-bound = +4.178e-02  OK
+trial 8 family 2: F(g) = 0.12169986  bound = 0.08565206  F-bound = +3.605e-02  OK
+trial 9 family 0: F(g) = 0.00672067  bound = 0.00670592  F-bound = +1.476e-05  OK
+trial 10 family 1: F(g) = 0.12386402  bound = 0.08393025  F-bound = +3.993e-02  OK
+trial 11 family 2: F(g) = 0.12394289  bound = 0.08066189  F-bound = +4.328e-02  OK
+min slack: 6.742213840789236e-09 -> ALL OK

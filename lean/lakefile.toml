@@ -1,0 +1,12 @@
+name = "far221"
+version = "0.1.0"
+defaultTargets = ["Far221"]
+allowNonModules = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "f5b7d335d253ead4ba240b0748f9eb3c2f4855a3"
+
+[[lean_lib]]
+name = "Far221"

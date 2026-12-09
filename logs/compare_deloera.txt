@@ -1,0 +1,4 @@
+n=  34: unordered: ours 1, De Loera et al. optimum 1 (equal)   ordered: ours 1, ILP optimum 1 (equal)
+n=  50: unordered: ours 2, De Loera et al. optimum 2 (equal)   ordered: ours 2, ILP optimum 2 (equal)
+n=  75: unordered: ours 4, De Loera et al. optimum 4 (equal)   ordered: ours 6, ILP optimum 6 (equal)
+n= 100: unordered: ours 7, De Loera et al. optimum 7 (equal)   ordered: ours 11, ILP optimum 11 (equal)

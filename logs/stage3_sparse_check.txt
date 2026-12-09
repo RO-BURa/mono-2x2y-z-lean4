@@ -1,0 +1,2 @@
+sparse assembly: Q' + Q'^T == 2 Q : True ; C' == C : True ; gamma failures: 0
+cut pairs: 156  cut entries in cert: 156

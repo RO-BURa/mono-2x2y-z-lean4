@@ -1,0 +1,13 @@
+    group 0 far intervals: [0.0000,0.0693], [0.1385,0.4502], [0.6407,1.0000]
+    group 1 far intervals: [0.0000,0.0779], [0.1818,0.4481]
+(1) h_far = 40/231 = 0.173160
+(2) zone a: [0.0693,0.1385] kappa = 5 = 5.0000
+(2) zone b: [0.0779,0.1818] kappa = 4 = 4.0000
+(2) zone c: [0.4502,0.6407] kappa = 20/17 = 1.1765
+(2) zone d: [0.4481,0.5000] kappa = 4 = 4.0000
+(3) A-kernel blocks equal to 1: [('a', 'a'), ('a', 'b'), ('b', 'a'), ('b', 'b')]
+    B-kernel blocks equal to 1: [('a', 'c'), ('b', 'c')]
+(4) M minors: 3.5000, 9.5000, 1.0882  -> PD: True
+(5) radius r = h_far/6 = 20/693 = 0.028860
+LOCAL LEMMA VERIFIED
+exit 0

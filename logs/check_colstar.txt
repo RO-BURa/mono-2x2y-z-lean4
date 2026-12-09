@@ -1,0 +1,11 @@
+n=     1  mono(colStar)=         0  n^2/616=         0.00  (mono - n^2/616)/n = -0.0016  within Lean bounds: True
+n=     2  mono(colStar)=         0  n^2/616=         0.01  (mono - n^2/616)/n = -0.0032  within Lean bounds: True
+n=    10  mono(colStar)=         0  n^2/616=         0.16  (mono - n^2/616)/n = -0.0162  within Lean bounds: True
+n=    77  mono(colStar)=         8  n^2/616=         9.62  (mono - n^2/616)/n = -0.0211  within Lean bounds: True
+n=   100  mono(colStar)=        11  n^2/616=        16.23  (mono - n^2/616)/n = -0.0523  within Lean bounds: True
+n=   616  mono(colStar)=       586  n^2/616=       616.00  (mono - n^2/616)/n = -0.0487  within Lean bounds: True
+n=  1000  mono(colStar)=      1572  n^2/616=      1623.38  (mono - n^2/616)/n = -0.0514  within Lean bounds: True
+n=  1540  mono(colStar)=      3772  n^2/616=      3850.00  (mono - n^2/616)/n = -0.0506  within Lean bounds: True
+n=  3080  mono(colStar)=     15242  n^2/616=     15400.00  (mono - n^2/616)/n = -0.0513  within Lean bounds: True
+n=  6160  mono(colStar)=     61282  n^2/616=     61600.00  (mono - n^2/616)/n = -0.0516  within Lean bounds: True
+n= 10007  mono(colStar)=    162014  n^2/616=    162565.01  (mono - n^2/616)/n = -0.0551  within Lean bounds: True

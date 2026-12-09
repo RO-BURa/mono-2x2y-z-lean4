@@ -1,0 +1,1 @@
+min over 40 random local moves of F - 1/154 = 0.00019328614943498062 (>= 0 expected)

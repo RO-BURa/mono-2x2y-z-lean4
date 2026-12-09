@@ -1,0 +1,4 @@
+⚠ [2145/2148] Built Far221.KernelRows (403s)
+⚠ [2147/2148] Built Far221.KernelFinal (16s)
+Build completed successfully (2148 jobs).
+[exit 0, 421.7s, maxRSS 3009 MB]
